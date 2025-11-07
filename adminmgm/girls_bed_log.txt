@@ -1,0 +1,105 @@
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:06:09:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:09:44:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:09:55:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:10:30:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:10:30:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:10:30:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-18 20:10:42:
+Raw bed data count: 1
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-19 05:21:16:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'pending'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-19 05:21:31:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'pending'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-19 05:21:35:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-20 05:16:55:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-06-21 18:06:36:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-07-18 06:59:16:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-07-18 08:19:56:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-07-18 08:23:25:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1
+GIRLS HOSTEL FIXED - Bed allocation data as of 2025-07-18 08:24:08:
+Raw bed data count: 2
+Email: 'sd23_vamika@mgmcen.ac.in' -> Clean: 'sd23_vamika@mgmcen.ac.in' -> Bed: GH-G01A -> Status: 'accepted'
+Email: 'sd23_radha@mgmcen.ac.in' -> Clean: 'sd23_radha@mgmcen.ac.in' -> Bed: GH-G07A -> Status: 'accepted'
+
+Checking allocated_beds table for female students:
+Mixed bed data count: 1

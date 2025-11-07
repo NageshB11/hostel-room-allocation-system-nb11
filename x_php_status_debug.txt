@@ -1,0 +1,235 @@
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:31:29 ===
+Boys beds found: 2
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:41:19 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:41:20 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:41:21 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:43:27 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:43:58 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:43:58 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:43:59 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:44:16 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:44:59 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 08:45:02 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 19:54:23 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-18 20:13:06 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-19 05:15:44 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 1
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-19 05:40:42 ===
+Boys beds found: 3
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-21 17:48:12 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-21 17:48:32 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-21 17:51:05 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-21 17:51:06 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-22 08:08:44 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-06-25 20:16:42 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-07-06 08:32:07 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-07-18 06:55:40 ===
+Boys beds found: 4
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+=== X.PHP FIXED STATUS DEBUG LOG - 2025-07-18 08:14:12 ===
+Boys beds found: 5
+BOYS - Bed: BH-G01A | Email: sd23_ballurkar_nagesh@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01B | Email: sd23_someshwar_shewalkar@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+BOYS - Bed: BH-G02A | Email: sd23_jiten@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+
+Girls beds found: 2
+GIRLS - Bed: GH-G01A | Email: sd23_vamika@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted
+GIRLS - Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Bed Status: accepted | Admission Status: accepted | Final: accepted

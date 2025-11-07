@@ -1,0 +1,12 @@
+REGISTRATION SUCCESS - 2025-06-18 08:34:07
+Bed: BH-G01C | Email: sd23_atre_yash@mgmcen.ac.in | Hostel: boys | Table: allocated_beds
+
+REGISTRATION SUCCESS - 2025-06-19 05:16:38
+Bed: GH-G07A | Email: sd23_radha@mgmcen.ac.in | Hostel: girls | Table: allocated_beds_girls
+
+REGISTRATION SUCCESS - 2025-06-19 05:41:28
+Bed: BH-G10A | Email: s22_buddhewad_advith@mgmcen.ac.in | Hostel: boys | Table: allocated_beds
+
+REGISTRATION SUCCESS - 2025-07-18 07:04:24
+Bed: BH-G02A | Email: sd23_jiten@mgmcen.ac.in | Hostel: boys | Table: allocated_beds
+

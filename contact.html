@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+  <header>
+
+    <div class="header-top" style="background-color: #876dc7; color: white; padding: 10px 20px; position: relative; height: 100px; display: flex; align-items: center;">
+  
+      <div style="position: absolute; left: 20px; display: flex; align-items: center;">
+        <img src="./images/logo.jpeg" alt="Logo" class="college-logo" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid white; background-color: white;" />
+      </div>
+    
+      <div style="position: absolute; left: 50%; transform: translateX(-50%); text-align: center;">
+        <div style="font-size: 18px; font-weight: bold;">MAHATMA GANDHI MISSION's</div>
+        <div style="font-size: 24px; font-weight: bold;">COLLEGE OF ENGINEERING, NANDED</div>
+        <div style="font-size: 16px; font-weight: bold;">Hostel Room Alloactaion</div>
+        <div class="top-bar">
+          <div>Near Airport Road, Nanded - 431605</div>
+        </div>
+      </div>
+    
+    </div>
+    
+    <div class="navbar">
+      <a href="./index.html">Home</a>
+      <a href="./index.html">About Us</a>
+      <a href="./contact.html" class="active">Contact Us</a>
+      <a href="./login.php">Login</a>
+    </div>
+  </header>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="aa701ea5-026a-4165-b09d-a47389f965d1" />
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Submit Form</button>
+  </form>
+</body>
+</html>

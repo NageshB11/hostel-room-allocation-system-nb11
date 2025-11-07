@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hostel Room Allocation</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    .header-top {
+      background: linear-gradient(135deg, #876dc7, #a855f7);
+      transition: all 0.3s ease;
+    }
+    .college-logo {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .college-logo:hover {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 8px 20px rgba(135, 109, 199, 0.4);
+    }
+    .navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #5e4aa0;
+    padding: 10px 0;
+  }
+  .navbar a {
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  .navbar a:hover {
+    background-color: lightblue;
+    color: #004080;
+  }
+  .navbar a.active {
+    background-color: white;
+    color: #876dc7;
+    font-weight: bold;
+    border: 1px solid #876dc7;
+  }
+  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  marquee {
+      padding: 15px;
+      background: linear-gradient(90deg, #f0f8ff, #e6f3ff, #f0f8ff);
+      font-weight: bold;
+      color: #333;
+      border-top: 3px solid #876dc7;
+      border-bottom: 3px solid #876dc7;
+      animation: backgroundShift 3s ease-in-out infinite;
+    }
+    @keyframes backgroundShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+.slider-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #f0f0f0, #e8e8e8);
+}
+.slider-container img {
+  width: 40%; 
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .slider-container {
+    flex-direction: column;
+    align-items: center;
+  } 
+  .slider-container img {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+ .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #e0e0f8, #f0f0ff, #e8e8ff);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(135, 109, 199, 0.1) 0%, transparent 70%);
+      animation: rotate 20s linear infinite;
+    }
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 2;
+      margin-bottom: 20px;
+      animation: fadeInUp 1s ease-out;
+    }
+    .hero p {
+      position: relative;
+      z-index: 2;
+      animation: fadeInUp 1s ease-out 0.3s both;
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .cta-buttons {
+      position: relative;
+      z-index: 2;
+      animation: fadeInUp 1s ease-out 0.6s both;
+    }
+    .cta-buttons a {
+      display: inline-block;
+      padding: 15px 30px;
+      margin-top: 20px;
+      background: linear-gradient(135deg, #876dc7, #a855f7);
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(135, 109, 199, 0.3);
+    }
+    .cta-buttons a::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s ease;
+    }
+    .cta-buttons a:hover::before {
+      left: 100%;
+    }
+    .cta-buttons a:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 8px 25px rgba(135, 109, 199, 0.4);
+      background: linear-gradient(135deg, #a855f7, #876dc7);
+    }
+    .cta-buttons a:active {
+      transform: translateY(-1px) scale(1.02);
+    }
+    #about {
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #f4f7fa, #ffffff);
+    }
+    .section-container {
+      max-width: 800px;
+      margin: auto;
+      animation: fadeIn 1s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      color: #333;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, #876dc7, #a855f7);
+      border-radius: 2px;
+    }
+    .section-text {
+      text-align: justify;
+      margin-bottom: 30px;
+      line-height: 1.6;
+      transition: all 0.3s ease;
+    }
+    .section-text:hover {
+      color: #555;
+      transform: translateX(5px);
+    }
+    .info-block {
+      margin-bottom: 30px;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      border-left: 4px solid #876dc7;
+    }
+    .info-block:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(135, 109, 199, 0.2);
+      border-left-width: 6px;
+    }
+    .info-block h3 {
+      color: #876dc7;
+      margin-bottom: 15px;
+      transition: color 0.3s ease;
+    }
+    .info-block:hover h3 {
+      color: #a855f7;
+    }
+    .info-block ul li {
+      margin-bottom: 8px;
+      transition: all 0.3s ease;
+      padding-left: 10px;
+    }
+    .info-block ul li:hover {
+      color: #876dc7;
+      transform: translateX(10px);
+    }
+    @media (max-width: 768px) {
+      .slider-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .slider-container img {
+        width: 80%;
+        margin-bottom: 20px;
+      }
+      .navbar a {
+        float: none;
+        display: block;
+        text-align: left;
+      } 
+      .hero h1 {
+        font-size: 2em;
+      }
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      animation: pageLoad 0.8s ease-out;
+    }
+    @keyframes pageLoad {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .header-top div[style*="text-center"] div {
+      transition: all 0.3s ease;
+    }
+    .header-top div[style*="text-center"]:hover div {
+      transform: scale(1.02);
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top" style="background-color: #876dc7; color: white; padding: 10px 20px; position: relative; height: 100px; display: flex; align-items: center;">
+      <div style="position: absolute; left: 20px; display: flex; align-items: center;">
+        <img src="./images/logo.jpeg" alt="Logo" class="college-logo" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid white; background-color: white;" />
+      </div>
+
+      <div style="position: absolute; left: 50%; transform: translateX(-50%); text-align: center;">
+        <div style="font-size: 18px; font-weight: bold;">MAHATMA GANDHI MISSION's</div>
+        <div style="font-size: 24px; font-weight: bold;">COLLEGE OF ENGINEERING, NANDED</div>
+        <div style="font-size: 16px; font-weight: bold;">Hostel Room Allocation</div>
+        <div class="top-bar">
+          <div>Near Airport Road, Nanded - 431605</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="navbar">
+      <a href="./index.html" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="./contact.html">Contact Us</a>
+      <a href="./login.php">Login</a>
+    </div>
+  </header>
+
+  <marquee>
+    🏠 Welcome to the MGM's Hostel Room Allocation System! Stay organized, stay informed, and manage your hostel experience efficiently. ✨
+  </marquee>
+
+  <div class="slider-container">
+    <img src="./images/hostel1.jpg" alt="Hostel View 1">
+    <img src="./images/MGM.webp" alt="Hostel View 2">
+    <img src="./images/hostel.jpg" alt="Hostel View 3">
+  </div>
+
+  <section class="hero">
+    <h1>Welcome to Hostel Room Allocation System</h1>
+    <p>Apply for hostel rooms online, track your allotment, and stay updated with ease.</p>
+    <div class="cta-buttons">
+      <a href="x.php">New Registration</a>
+    </div>
+  </section>
+
+  <section id="about" style="padding: 50px 20px; background: #f4f7fa;">
+    <div class="section-container">
+      <h2 class="section-title">About MGM's Hostel</h2>
+      <p class="section-text">
+        Hostel facilities for boys and girls are available on the campus spreading over 2630 Sq.m area. These hostels can accommodate 60 and 99, boys and girls respectively. Spacious 3-bed living rooms, 24-hour hot water and power supply, RO purified drinking water, Internet, etc. are provided. Hostel mess is run on a co-operative basis so it's very affordable for students. A hygienic and well-maintained canteen with homely preparations is also available for the inmates of the hostels as well as day scholars and staff of the campus.
+      </p>
+      <div class="info-block">
+        <h3>Vision</h3>
+        <p>To provide a transparent, efficient, and student-friendly hostel room allocation experience through innovative technology, ensuring comfort, safety, and organized living for all hostel residents.</p>
+      </div>
+      <div class="info-block">
+        <h3>Mission</h3>
+        <ul>
+          <li>To automate the student room assignment process fairly and efficiently.</li>
+          <li>To empower hostel administrators with data-driven insights and room availability statistics.</li>
+          <li>To foster a smart campus environment by reducing manual tasks and improving allocation accuracy.</li>
+          <li>To notify students instantly via email about their room allocation status.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

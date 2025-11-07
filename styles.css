@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    min-height: 100vh;
+  }
+  
+  a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  header {
+    background-color: #876dc7;
+    color: white;
+  }
+  
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    height: 100px;
+  }
+  
+  .left-logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .college-logo {
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+    border-radius: 50%;
+    border: 2px solid white;
+    object-fit: cover;
+    background-color: white;
+  }
+  
+  .college-name {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #5e4aa0;
+    padding: 10px 0;
+  }
+  
+  .navbar a {
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  
+  .navbar a:hover {
+    background-color: lightblue;
+    color: #004080;
+  }
+  
+  .navbar a.active {
+    background-color: white;
+    color: #876dc7;
+    font-weight: bold;
+    border: 1px solid #876dc7;
+  }
+  
+  marquee {
+    background-color: lightsteelblue;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+  }
+  
+  form {
+    background-color: white;
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="password"],
+  form input[type="name"],
+  form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+  }
+  
+  form input:focus,
+  form textarea:focus {
+    border-color: #876dc7;
+    outline: none;
+  }
+  
+  form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0066cc;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  form button:hover {
+    background-color: #6c50b8;
+  }
+  
+  .form-footer-text {
+    margin-top: 15px;
+    font-size: 15px;
+  }
+  
+  .form-footer-text a {
+    color: #0066cc;
+    text-decoration: none;
+  }
+  
+  .form-footer-text a:hover {
+    text-decoration: underline;
+  }
+  
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #eee;
+  }
+  
+  .hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .cta-buttons a {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #5e4aa0;
+    color: white;
+    border-radius: 5px;
+    display: inline-block;
+  }
+  
+  .slider-container {
+    width: 100%;
+    max-width: 640px;
+    margin: 20px auto;
+    overflow: hidden;
+    background-color: transparent;
+  }
+  
+  .slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .slider img {
+    width: 80%;
+    max-width: 400px;
+    display: none;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .section-container {
+    max-width: 960px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+  }
+  
+  .section-container:hover {
+    transform: scale(1.01);
+  }
+  
+  .section-title {
+    font-size: 30px;
+    color: #5c4db1;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .section-text {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 30px;
+    color: #444;
+  }
+  
+  .info-block {
+    margin-bottom: 30px;
+  }
+  
+  .info-block h3 {
+    font-size: 24px;
+    color: #333;
+    border-left: 6px solid #5c4db1;
+    padding-left: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .info-block p,
+  .info-block ul {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  .info-block ul {
+    list-style: square inside;
+    padding-left: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .section-container {
+      padding: 20px;
+    }
+  
+    .section-title {
+      font-size: 24px;
+    }
+  
+    .info-block h3 {
+      font-size: 20px;
+    }
+  
+    .slider-container {
+      width: 90%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .college-name {
+      font-size: 20px;
+    }
+  
+    .navbar {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+  .log {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10; /* ensures it's on top */
+  }
+  
+  .log a {
+    padding: 10px 18px;
+    background-color: #ff4b5c;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .log a:hover {
+    background-color: #e03a4e;
+    transform: scale(1.05);
+  }
+  
